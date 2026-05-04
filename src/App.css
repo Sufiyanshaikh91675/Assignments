@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: black;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+#about {
+  background-color: #f2f2f2;
+}
+
+#projects {
+  background-color: white;
+}
+
+#skills {
+  background-color: #f2f2f2;
+}
+
+#resume {
+  background-color: white;
+}
+
+#contact {
+  background-color: #f2f2f2;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 8px;
+  }
+
+  section {
+    padding: 20px;
+  }
+}
